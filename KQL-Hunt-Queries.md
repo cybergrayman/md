@@ -1,8 +1,18 @@
 # KQL Hunt Queries
 
+## Contents
+1. [Windows DFIR](#1-windows-dfir)
+2. [Linux DFIR](#2-linux-dfir)
+3. [Network Hunting – Zeek](#3-network-hunting--zeek)
+4. [Network Hunting – Suricata](#4-network-hunting--suricata)
+5. [Web Application & Authentication](#5-web-application--authentication)
+6. [Cross-Platform Investigation](#6-cross-platform-investigation)
+
 ---
 
-## 1. Windows (`winlogbeat-*` / `logs-windows.*` / Sysmon)
+---
+
+## 1. Windows DFIR
 
 ### Authentication & Privilege Escalation
 | KQL Query | What It Does |
@@ -70,7 +80,7 @@
 
 ---
 
-## 2. Linux (`auditbeat-*` / `filebeat-*` / `logs-linux.*` / `syslog`)
+## 2. Linux DFIR
 
 ### Authentication & Sudo
 | KQL Query | What It Does |
@@ -125,7 +135,7 @@
 
 ---
 
-## 3. Zeek Network Logs (`zeek-*` / `filebeat-*` / `network-*`)
+## 3. Network Hunting – Zeek
 
 ### DNS & Tunneling
 | KQL Query | What It Does |
@@ -174,7 +184,7 @@
 
 ---
 
-## 4. Suricata IDS (`suricata-*` / `eve-*`)
+## 4. Network Hunting – Suricata
 
 | KQL Query | What It Does |
 | :--- | :--- |
@@ -196,7 +206,7 @@
 
 ---
 
-## 5. Web & Auth Logs (`apache*` / `nginx*` / `auth*` / `secure*`)
+## 5. Web Application & Authentication
 
 ### Web Attacks & Exploitation
 | KQL Query | What It Does |
@@ -232,7 +242,7 @@
 
 ---
 
-## 6. Fast Cross-OS Pivots
+## 6. Cross-Platform Investigation
 
 | KQL Query | What It Does |
 | :--- | :--- |
