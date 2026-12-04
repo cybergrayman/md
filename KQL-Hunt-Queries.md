@@ -15,6 +15,7 @@
 ## 1. Windows DFIR
 
 ### Authentication & Privilege Escalation
+
 | KQL Query | What It Does |
 | :--- | :--- |
 | `event.code : (4624 OR 4625 OR 4648) AND NOT user.name : (*SYSTEM* OR *$)` | Finds non-system logon successes (4624), failures (4625), and explicit credential logons (4648). |
